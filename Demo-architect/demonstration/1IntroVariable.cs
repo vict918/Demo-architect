@@ -88,6 +88,16 @@ namespace Demo_architect.demonstration
             var maValeur2 = 1123;
             var maValeur3 = true;
 
+            // ----------------------------------------------------------
+            // type nullable
+
+            string? messageNullable = Console.ReadLine();
+
+            messageNullable = null;
+
+
+            string? nom = null;
+
 
             // ----------------------------------
 
@@ -112,6 +122,27 @@ namespace Demo_architect.demonstration
 
             // Afficher le type d'une variable
             Type typeOfResult = result.GetType();
+
+
+            // -------------------------------------
+            // Constante
+            // variable dont la valeur ne changera pas pendant l'execution
+            const double PI = 3.14;
+
+
+            // --------------------------------------
+            // type valeur : Travaille avec la valeur 
+
+            int nb1 = 1;
+            int nb2 = nb1;
+
+            // type référence : travaille avec la référence
+            object o = new();
+
+            Object o2 = o;
+
+
+
         }
 
     }
